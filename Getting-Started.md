@@ -4,7 +4,7 @@ Superplan is designed to be plug and play.
 
 ## 1. Install
 
-curl -fsSL https://raw.githubusercontent.com/superplan-md/superplan-plugin/alpha.4/scripts/install.sh | SUPERPLAN_REF=alpha.4 sh
+curl -fsSL https://raw.githubusercontent.com/superplan-md/superplan-plugin/dev/scripts/install.sh | sh
 
 ## 2. Initialize
 
